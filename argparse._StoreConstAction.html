@@ -7,7 +7,7 @@
   <head>
     
     <title>argparse._StoreConstAction</title>
-    <meta name="generator" content="pydoctor 23.9.0"> 
+    <meta name="generator" content="pydoctor 25.10.1"> 
         
     </meta>
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
@@ -15,11 +15,14 @@
     <link rel="stylesheet" type="text/css" href="bootstrap.min.css" />
     <link rel="stylesheet" type="text/css" href="apidocs.css" />
     <link rel="stylesheet" type="text/css" href="extra.css" />
+    
 </head>
 
   <body>
 
-    
+    <div class="github-link-bar">
+  <a href="https://github.com/bw2/ConfigArgParse">View source on GitHub</a>
+</div>
 
     <nav class="navbar navbar-default mainnavbar">
       
@@ -31,7 +34,7 @@
       
       <div class="navlinks">
         <span class="navbar-brand">
-          <a href="https://github.com/bw2/ConfigArgParse" class="projecthome">ConfigArgParse 1.7</a> <a href="index.html">API Documentation</a>
+          <a href="https://github.com/bw2/ConfigArgParse" class="projecthome">ConfigArgParse 1.3.post1.dev217+g705e727b8</a> <a href="index.html">API Documentation</a>
         </span>
 
         <a href="moduleIndex.html">
@@ -52,7 +55,7 @@
             
             <span class="input-group-btn">
               <a style="display: none;" class="btn btn-default" id="search-clear-button" title="Clear" onclick="clearSearch()"><img src="fonts/x-circle.svg" alt="Clear" /></a>
-              <a class="btn btn-default" id="search-help-button" title="Help" onclick="toggleSearchHelpText()"><img src="fonts/info.svg" alt="Help" /></a>
+              <a class="btn btn-default" id="apidocs-help-button" title="Help" href="apidocs-help.html"><img src="fonts/info.svg" alt="Help" /></a>
             </span>
           </div>
         </div>
@@ -76,39 +79,6 @@
             <h1>Cannot search: JavaScript is not supported/enabled in your browser.</h1>
         </noscript>
 
-        <div class="hint" id="search-help-box">
-          <p class="rst-last">
-      
-            Search bar offers the following options:
-            <ul>   
-                <li>
-                  <strong>Term presence.</strong> The below example searches for documents that 
-                    must contain “foo”, might contain “bar” and must not contain “baz”: <code>+foo bar -baz</code>
-                </li> 
-
-                <li>
-                  <strong>Wildcards.</strong> The below example searches for documents with words beginning with “foo”: <code>foo*</code>
-                </li> 
-
-                <li>
-                  <strong>Search in specific fields.</strong> The following search matches all objects 
-                  in "twisted.mail" that matches “search”: <code>+qname:twisted.mail.* +search</code>
-
-                  <p>
-                    Possible fields: 'name', 'qname' (fully qualified name), 'docstring', and 'kind'.
-                    Last two fields are only applicable if "search in docstrings" is enabled.
-                  </p>
-                </li>
-
-                <li>
-                  <strong>Fuzzy matches.</strong> The following search matches all documents 
-                  that have a word within 1 edit distance of “foo”: <code>foo~1</code>
-                </li>
-            </ul>
-
-          </p>
-        </div>
-
         <div id="search-status"> </div>
 
         <div class="warning" id="search-warn-box" style="display: none;">
@@ -119,8 +89,8 @@
           <!-- Filled dynamically by JS -->
         </table>
         
-        <div style="margin-top: 8px;">
-          <p>Results provided by <a href="https://lunrjs.com">Lunr.js</a></p>
+        <div style="margin-top: 10px;">
+          <p>For more information on the search, visit the <a href="apidocs-help.html#rst-search">help page</a>.</p>
         </div>
       </div>
 
@@ -748,7 +718,7 @@
 
 </nav>
         </div>
-        <div id="collapseSideBar">
+        <div id="collapse-sidebar">
           <a class="btn btn-link" onclick="toggleSideBarCollapse()" title="Toggle Sidebar Collapse">
           </a>
         </div> 
@@ -756,14 +726,14 @@
        
       </div>
 
-      <div id="main" class="">
+      <main class="">
         
 
         
 
         <div class="page-header">
           <h1 class="class private"><code><code><a href="argparse.html" class="internal-link">argparse</a></code><wbr></wbr>.<code><a href="argparse._StoreConstAction.html" class="internal-link" title="argparse._StoreConstAction">_StoreConstAction</a></code></code></h1>
-          <div id="showPrivate">
+          <div id="show-private">
             <button class="btn btn-link" onclick="togglePrivate()">Toggle Private API</button>
           </div>
         </div>
@@ -773,15 +743,14 @@
         </div>
 
         <div class="extrasDocstring">
-          <p class="class-signature"><code><span class="py-keyword">class</span> <span class="py-defname">_StoreConstAction</span>(<a href="argparse.Action.html" class="internal-link" title="argparse.Action">Action</a>): <a href="https://github.com/bw2/ConfigArgParse/tree/ee77f44d03415f2afe73c82096bae2293db29a3b/argparse.py#L939" class="sourceLink">(source)</a></code></p><p>Known subclasses: <code><a href="argparse._StoreFalseAction.html" class="internal-link">argparse._StoreFalseAction</a></code>, <code><a href="argparse._StoreTrueAction.html" class="internal-link">argparse._StoreTrueAction</a></code></p><p>Constructor: <code><a href="#__init__" class="internal-link" title="argparse._StoreConstAction.__init__">_StoreConstAction(option_strings, dest, const, default, ...)</a></code></p>
-          <p><a href="classIndex.html#argparse._StoreConstAction">View In Hierarchy</a></p>
+          <p class="class-signature"><code><span class="py-keyword">class</span> <span class="py-defname">_StoreConstAction</span>(<a href="argparse.Action.html" class="internal-link" title="argparse.Action">Action</a>): <a href="https://github.com/python/cpython/blob/v3.9.25/Lib/argparse.py#L939" class="sourceLink">(source)</a></code></p><p>Known subclasses: <code><a href="argparse._StoreFalseAction.html" class="internal-link">argparse._StoreFalseAction</a></code>, <code><a href="argparse._StoreTrueAction.html" class="internal-link">argparse._StoreTrueAction</a></code></p><p>Constructor: <code><a href="#__init__" class="internal-link" title="argparse._StoreConstAction.__init__">_StoreConstAction(option_strings, dest, const, default, ...)</a></code></p><p><a href="classIndex.html#argparse._StoreConstAction">View In Hierarchy</a></p>
         </div>
 
         <div class="moduleDocstring">
           <div><p class="undocumented">Undocumented</p></div>
         </div>
 
-        <div id="splitTables">
+        <div id="split-tables">
           <table class="children sortable" id="id23">
   
   
@@ -789,12 +758,12 @@
     
     <td>Method</td>
     <td><code><a href="#__call__" class="internal-link" title="argparse._StoreConstAction.__call__">__call__</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="method">
     
     <td>Method</td>
     <td><code><a href="#__init__" class="internal-link" title="argparse._StoreConstAction.__init__">__init__</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr>
 </table>
           
@@ -808,62 +777,62 @@
     
     <td>Method</td>
     <td><code><a href="argparse.Action.html#format_usage" class="internal-link" title="argparse.Action.format_usage">format<wbr></wbr>_usage</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="baseinstancevariable">
     
     <td>Instance Variable</td>
     <td><code><a href="argparse.Action.html#choices" class="internal-link" title="argparse.Action.choices">choices</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="baseinstancevariable">
     
     <td>Instance Variable</td>
     <td><code><a href="argparse.Action.html#const" class="internal-link" title="argparse.Action.const">const</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="baseinstancevariable">
     
     <td>Instance Variable</td>
     <td><code><a href="argparse.Action.html#default" class="internal-link" title="argparse.Action.default">default</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="baseinstancevariable">
     
     <td>Instance Variable</td>
     <td><code><a href="argparse.Action.html#dest" class="internal-link" title="argparse.Action.dest">dest</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="baseinstancevariable">
     
     <td>Instance Variable</td>
     <td><code><a href="argparse.Action.html#help" class="internal-link" title="argparse.Action.help">help</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="baseinstancevariable">
     
     <td>Instance Variable</td>
     <td><code><a href="argparse.Action.html#metavar" class="internal-link" title="argparse.Action.metavar">metavar</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="baseinstancevariable">
     
     <td>Instance Variable</td>
     <td><code><a href="argparse.Action.html#nargs" class="internal-link" title="argparse.Action.nargs">nargs</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="baseinstancevariable">
     
     <td>Instance Variable</td>
     <td><code><a href="argparse.Action.html#option_strings" class="internal-link" title="argparse.Action.option_strings">option<wbr></wbr>_strings</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="baseinstancevariable">
     
     <td>Instance Variable</td>
     <td><code><a href="argparse.Action.html#required" class="internal-link" title="argparse.Action.required">required</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="baseinstancevariable">
     
     <td>Instance Variable</td>
     <td><code><a href="argparse.Action.html#type" class="internal-link" title="argparse.Action.type">type</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="basemethod private">
     
     <td>Method</td>
     <td><code><a href="argparse.Action.html#_get_kwargs" class="internal-link" title="argparse.Action._get_kwargs">_get<wbr></wbr>_kwargs</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr>
 </table>
             
@@ -877,12 +846,12 @@
     
     <td>Method</td>
     <td><code><a href="argparse._AttributeHolder.html#__repr__" class="internal-link" title="argparse._AttributeHolder.__repr__">__repr__</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr><tr class="basemethod private">
     
     <td>Method</td>
     <td><code><a href="argparse._AttributeHolder.html#_get_args" class="internal-link" title="argparse._AttributeHolder._get_args">_get<wbr></wbr>_args</a></code></td>
-    <td><span class="undocumented">Undocumented</span></td>
+    <td><span class="rst-undocumented">Undocumented</span></td>
   </tr>
 </table>
             
@@ -890,7 +859,7 @@
             
         </div>
 
-        <div id="childList">
+        <div id="child-list">
           <div class="basemethod">
   
   
@@ -903,8 +872,8 @@
   <div class="functionHeader">
     
     
-    <span class="py-keyword">def</span> <span class="py-defname">__call__</span><span class="function-signature">(self, parser, namespace, values, option_string=<a href="https://docs.python.org/3/library/constants.html#None" class="intersphinx-link">None</a>)</span>:
-    <a class="sourceLink" href="https://github.com/bw2/ConfigArgParse/tree/ee77f44d03415f2afe73c82096bae2293db29a3b/argparse.py#L958">
+    <span class="py-keyword">def</span>&#160;<span class="py-defname">__call__</span><span class="function-signature">(<span class="rst-sig-param"><span class="rst-undocumented">self</span>, </span><span class="rst-sig-param">parser, </span><span class="rst-sig-param">namespace, </span><span class="rst-sig-param">values, </span><span class="rst-sig-param">option_string=<a href="https://docs.python.org/3/builtins/constants.html#None" class="intersphinx-link">None</a></span>):</span>
+    <a class="sourceLink" href="https://github.com/python/cpython/blob/v3.9.25/Lib/argparse.py#L958">
       
       (source)
     </a>
@@ -930,8 +899,8 @@
   <div class="functionHeader">
     
     
-    <span class="py-keyword">def</span> <span class="py-defname">__init__</span><span class="function-signature">(self, option_strings, dest, const, default=<a href="https://docs.python.org/3/library/constants.html#None" class="intersphinx-link">None</a>, required=<a href="https://docs.python.org/3/library/constants.html#False" class="intersphinx-link">False</a>, help=<a href="https://docs.python.org/3/library/constants.html#None" class="intersphinx-link">None</a>, metavar=<a href="https://docs.python.org/3/library/constants.html#None" class="intersphinx-link">None</a>)</span>:
-    <a class="sourceLink" href="https://github.com/bw2/ConfigArgParse/tree/ee77f44d03415f2afe73c82096bae2293db29a3b/argparse.py#L941">
+    <span class="py-keyword">def</span>&#160;<span class="py-defname">__init__</span><span class="function-signature long-signature">(<span class="rst-sig-param"><span class="rst-undocumented">self</span>, </span><span class="rst-sig-param">option_strings, </span><span class="rst-sig-param">dest, </span><span class="rst-sig-param">const, </span><span class="rst-sig-param">default=<a href="https://docs.python.org/3/builtins/constants.html#None" class="intersphinx-link">None</a>, </span><span class="rst-sig-param">required=<a href="https://docs.python.org/3/builtins/constants.html#False" class="intersphinx-link">False</a>, </span><span class="rst-sig-param">help=<a href="https://docs.python.org/3/builtins/constants.html#None" class="intersphinx-link">None</a>, </span><span class="rst-sig-param">metavar=<a href="https://docs.python.org/3/builtins/constants.html#None" class="intersphinx-link">None</a></span>):</span>
+    <a class="sourceLink" href="https://github.com/python/cpython/blob/v3.9.25/Lib/argparse.py#L941">
       
       (source)
     </a>
@@ -948,16 +917,16 @@
 </div>
         </div>
       
-      </div>
+      </main>
     </div>
 
     <footer class="navbar navbar-default">
 
   
-  <div class="container">
-    <a href="index.html">API Documentation</a> for <a href="https://github.com/bw2/ConfigArgParse" class="projecthome">ConfigArgParse 1.7</a>,
+  <div class="container-fluid">
+    <a href="index.html">API Documentation</a> for <a href="https://github.com/bw2/ConfigArgParse" class="projecthome">ConfigArgParse 1.3.post1.dev217+g705e727b8</a>,
   generated by <a href="https://github.com/twisted/pydoctor/">pydoctor</a>
-    23.9.0 at 2023-10-14 12:50:49.
+    25.10.1 at 2026-11-30 21:54:32.
   </div>
 
   <!-- Search related scripts needs to be loaded at the end of HTML 
